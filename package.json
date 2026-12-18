@@ -1,0 +1,17 @@
+{
+  "name": "tacchetta",
+  "version": "1.0.0",
+  "description": "Parametric, 3D-printable warm-up hangboard with a live web configurator",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "validate": "node tools/validate.mjs",
+    "fonts": "node tools/makefonts.mjs",
+    "serve": "npx --yes serve docs"
+  },
+  "devDependencies": {
+    "manifold-3d": "^3.5.5",
+    "opentype.js": "^1.3.4"
+  }
+}
